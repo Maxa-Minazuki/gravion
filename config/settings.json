@@ -1,0 +1,101 @@
+{
+  "city": {
+    "name": "Алматы",
+    "latitude": 43.2389,
+    "longitude": 76.8897,
+    "timezone": "Asia/Almaty"
+  },
+
+  "tts_order": ["elevenlabs", "edge", "piper"],
+
+  "elevenlabs": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "voice_name": "George",
+    "model": "eleven_flash_v2_5",
+    "models": {"kk": "eleven_v3"},
+    "languages": ["ru", "en", "kk"],
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "speed": 1.0
+  },
+
+  "voices": {
+    "ru": { "voice": "ru-RU-DmitryNeural", "rate": "-10%", "pitch": "-6Hz" },
+    "kk": { "voice": "kk-KZ-DauletNeural", "rate": "-8%", "pitch": "-4Hz" },
+    "en": { "voice": "en-GB-RyanNeural", "rate": "-8%", "pitch": "-4Hz" }
+  },
+
+  "piper": {
+    "ru": { "model": "ru_RU-dmitri-medium", "speaker": null, "length_scale": 1.05 },
+    "kk": { "model": "kk_KZ-issai-high", "speaker": 0, "length_scale": 1.0 }
+  },
+
+  "projects": [
+    {
+      "name": "Maxa World",
+      "aliases": ["maxa world", "макса ворлд", "макса", "maxa", "колония", "мир агентов"],
+      "about": "Живой 3D-город в японском стиле на Three.js: ИИ-агенты, которые пишут код, живут в нём как маленькие персонажи — работают в офисе-рёкане, гуляют по улицам с сакурой, а их настроение видно по лицам. Сделан на основе открытого проекта Bot Crossing.",
+      "show": "C:\\Users\\Acer\\MAXAWORLD\\docs\\maxa-world-demo.webm",
+      "folder": "C:\\Users\\Acer\\MAXAWORLD"
+    },
+    {
+      "name": "Sora no Sekai",
+      "aliases": ["sora no sekai", "сора но секай", "сора но сэкай", "сора", "sora", "игра", "rpg"],
+      "about": "Action RPG на Unreal Engine 5 в аниме-стиле: парящие небесные острова над бездной облаков, герой-изгнанник Кайто сражается с монстрами Кагэ из небесных разломов. Прокачка, квесты, боссы; внутри — все девять паттернов проектирования.",
+      "show": "C:\\Users\\Acer\\SoraNoSekai\\Docs\\screenshots\\01_title.png",
+      "folder": "C:\\Users\\Acer\\SoraNoSekai"
+    }
+  ],
+
+  "apps": {
+    "vs code": "code",
+    "вс код": "code",
+    "visual studio code": "code",
+    "блокнот": "notepad",
+    "notepad": "notepad",
+    "калькулятор": "calc",
+    "calculator": "calc",
+    "проводник": "explorer",
+    "explorer": "explorer",
+    "диспетчер задач": "taskmgr",
+    "task manager": "taskmgr",
+    "параметры": "ms-settings:",
+    "настройки": "ms-settings:",
+    "settings": "ms-settings:",
+    "paint": "mspaint",
+    "пэйнт": "mspaint",
+    "терминал": "wt",
+    "terminal": "wt",
+    "командная строка": "cmd",
+    "spotify": "spotify:",
+    "спотифай": "spotify:",
+    "steam": "steam://open/main",
+    "стим": "steam://open/main",
+    "chrome": "chrome",
+    "хром": "chrome",
+    "edge": "msedge",
+    "telegram": "tg://",
+    "телеграм": "tg://",
+    "discord": "discord://",
+    "дискорд": "discord://"
+  },
+
+  "sites": {
+    "youtube": "https://www.youtube.com",
+    "ютуб": "https://www.youtube.com",
+    "google": "https://www.google.com",
+    "гугл": "https://www.google.com",
+    "github": "https://github.com",
+    "гитхаб": "https://github.com",
+    "chatgpt": "https://chatgpt.com",
+    "claude": "https://claude.ai",
+    "клод": "https://claude.ai",
+    "instagram": "https://www.instagram.com",
+    "инстаграм": "https://www.instagram.com",
+    "почта": "https://mail.google.com",
+    "gmail": "https://mail.google.com",
+    "переводчик": "https://translate.google.com",
+    "карты": "https://2gis.kz/almaty",
+    "2гис": "https://2gis.kz/almaty"
+  }
+}
